@@ -1,4 +1,4 @@
-# Olá! Lembre-se que seu usuário não deve pensar ao usar o seu sistema! 👋
+# Olá! Seu usuário não deve pensar ao usar o seu sistema! 👋
 
 Desenvolvedor de software com **foco front-end desde <span style="color: #EE1895;">2019</span>**, formado em Análise e Desenvolvimento de Sistemas pela Fatec de São José do Rio Preto.
 
