@@ -1,7 +1,5 @@
 # Olá! Seja bem-vindo ao meu perfil 👋
 
-<img align="right" alt="Animação ilustrativa de boas-vindas" width="350" src="https://media4.giphy.com/media/h8sVibFE0NChi/giphy.gif" />
-
 Desenvolvedor de software com **foco front-end desde <span style="color: #EE1895;">2019</span>**, formado em Análise e Desenvolvimento de Sistemas pela Fatec de São José do Rio Preto.
 
 Tenho experiência no desenvolvimento de aplicações web, com especialização no ecossistema Angular e interesse constante em **experiência do usuário (UX), acessibilidade e qualidade de código**.
@@ -9,6 +7,7 @@ Tenho experiência no desenvolvimento de aplicações web, com especialização 
 Busco desenvolver interfaces que conciliem boas práticas de engenharia, usabilidade e soluções eficientes.
 
 <br clear="right"/>
+
 
 ## 📫 Vamos conversar?
 
