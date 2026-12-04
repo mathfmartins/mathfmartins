@@ -6,9 +6,6 @@ Tenho experiência no desenvolvimento de aplicações web, com especialização 
 
 Busco desenvolver interfaces que conciliem boas práticas de engenharia, usabilidade e soluções eficientes.
 
-<br clear="right"/>
-
-
 ## 📫 Vamos conversar?
 
 <a href="mailto:math.fmartinssp@gmail.com">
