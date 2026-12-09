@@ -1,6 +1,6 @@
-# Olá! Seu usuário não deve pensar ao usar o seu sistema! 👋
+# Olá! tudo bem? 👋
 
-Desenvolvedor de software com **foco front-end desde <span style="color: #EE1895;">2019</span>**, formado em Análise e Desenvolvimento de Sistemas pela Fatec de São José do Rio Preto.
+Sou Desenvolvedor de software com **foco front-end desde <span style="color: #EE1895;">2019</span>**, formado em Análise e Desenvolvimento de Sistemas pela Fatec de São José do Rio Preto.
 
 Tenho experiência no desenvolvimento de aplicações web, com especialização no ecossistema Angular e interesse constante em **experiência do usuário (UX), acessibilidade e qualidade de código**.
 
